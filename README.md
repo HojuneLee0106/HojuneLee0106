@@ -89,4 +89,5 @@ N-gram Language Modeling으로 도메인 어휘를 반영하고, Neural Rescorin
 - OPIc **IH** <sub>2026.03</sub>
 - 정보처리기사 <sub>2026.09 취득</sub>
 - ADSP <sub>2026.08 취득</sub>
+- SQLD <sub>2026.12 취득</sub>
 ---
